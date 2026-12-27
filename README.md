@@ -11,6 +11,7 @@ corepack pnpm typecheck
 | Function | What it does |
 |---|---|
 | `greet(name)` | `Hello, Ada!`, or `Hello, everyone!` without a name |
+| `parseDuration(text)` | Turns a duration into seconds: `1h 30m 15s` gives `5415`, `1h30` gives `5400` |
 | `slugify(text)` | Turns a title into a URL part: `Été à Libreville` gives `ete-a-libreville` |
 | `truncate(text, max)` | Shortens a text to `max` characters, `…` included |
 

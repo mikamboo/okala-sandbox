@@ -1,3 +1,4 @@
 export { greet } from "./greet.js";
+export { parseDuration } from "./parseDuration.js";
 export { slugify } from "./slugify.js";
 export { truncate } from "./truncate.js";

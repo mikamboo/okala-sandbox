@@ -12,6 +12,7 @@ corepack pnpm typecheck
 |---|---|
 | `fibonacci(n)` | Gives the number at position `n` of the Fibonacci sequence, `n` from 0 to 78: `fibonacci(10)` gives `55` |
 | `greet(name)` | `Hello, Ada!`, or `Hello, everyone!` without a name |
+| `initials(name)` | Gives the uppercase first letter of each word of a name: `Élodie Durand` gives `ÉD` |
 | `parseDuration(text)` | Turns a duration into seconds: `1h 30m 15s` gives `5415`, `1h30` gives `5400` |
 | `slugify(text)` | Turns a title into a URL part: `Été à Libreville` gives `ete-a-libreville` |
 | `toRoman(n)` | Writes a whole number in Roman numerals, `n` from 1 to 3999: `toRoman(2026)` gives `MMXXVI` |

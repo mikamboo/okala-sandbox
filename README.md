@@ -10,6 +10,7 @@ corepack pnpm typecheck
 
 | Function | What it does |
 |---|---|
+| `fibonacci(n)` | Gives the number at position `n` of the Fibonacci sequence, `n` from 0 to 78: `fibonacci(10)` gives `55` |
 | `greet(name)` | `Hello, Ada!`, or `Hello, everyone!` without a name |
 | `parseDuration(text)` | Turns a duration into seconds: `1h 30m 15s` gives `5415`, `1h30` gives `5400` |
 | `slugify(text)` | Turns a title into a URL part: `Été à Libreville` gives `ete-a-libreville` |

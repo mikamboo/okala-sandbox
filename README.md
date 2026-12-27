@@ -14,6 +14,7 @@ corepack pnpm typecheck
 | `greet(name)` | `Hello, Ada!`, or `Hello, everyone!` without a name |
 | `parseDuration(text)` | Turns a duration into seconds: `1h 30m 15s` gives `5415`, `1h30` gives `5400` |
 | `slugify(text)` | Turns a title into a URL part: `Été à Libreville` gives `ete-a-libreville` |
+| `toRoman(n)` | Writes a whole number in Roman numerals, `n` from 1 to 3999: `toRoman(2026)` gives `MMXXVI` |
 | `truncate(text, max)` | Shortens a text to `max` characters, `…` included |
 
 One function per file in `src/`, exported from `src/index.ts`, with its tests in `test/`.

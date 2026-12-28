@@ -1,4 +1,5 @@
 export { fibonacci } from "./fibonacci.js";
+export { formatBytes } from "./formatBytes.js";
 export { greet } from "./greet.js";
 export { initials } from "./initials.js";
 export { parseDuration } from "./parseDuration.js";

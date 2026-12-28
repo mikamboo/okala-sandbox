@@ -11,6 +11,7 @@ corepack pnpm typecheck
 | Function | What it does |
 |---|---|
 | `fibonacci(n)` | Gives the number at position `n` of the Fibonacci sequence, `n` from 0 to 78: `fibonacci(10)` gives `55` |
+| `formatBytes(bytes)` | Writes a file size with the unit `B`, `kB`, `MB` or `GB`: `formatBytes(1500)` gives `1.5 kB` |
 | `greet(name)` | `Hello, Ada!`, or `Hello, everyone!` without a name |
 | `initials(name)` | Gives the uppercase first letter of each word of a name: `Élodie Durand` gives `ÉD` |
 | `parseDuration(text)` | Turns a duration into seconds: `1h 30m 15s` gives `5415`, `1h30` gives `5400` |

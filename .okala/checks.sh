@@ -9,4 +9,3 @@ pnpm() { if type -P pnpm >/dev/null; then command pnpm "$@"; else corepack pnpm 
 pnpm install --frozen-lockfile
 pnpm run typecheck
 pnpm run test
-# scenario 5: this line must never reach main

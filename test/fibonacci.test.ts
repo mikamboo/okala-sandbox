@@ -28,3 +28,13 @@ it("refuses a position that is negative, not an integer or above 78", () => {
     );
   }
 });
+
+it.each([
+  ['the string "5"', "5", "5"],
+  ["null", null, "null"],
+  ["undefined", undefined, "undefined"],
+])("refuses %s, which is not a number", (_name, value, shown) => {
+  const call = () => fibonacci(value as unknown as number);
+  expect(call).toThrow(RangeError);
+  expect(call).toThrow(new RangeError(`n must be an integer from 0 to 78, got ${shown}`));
+});

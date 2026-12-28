@@ -1,3 +1,4 @@
+export { can } from "./can.js";
 export { fibonacci } from "./fibonacci.js";
 export { formatBytes } from "./formatBytes.js";
 export { greet } from "./greet.js";

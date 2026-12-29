@@ -5,5 +5,6 @@ export { greet } from "./greet.js";
 export { initials } from "./initials.js";
 export { parseDuration } from "./parseDuration.js";
 export { slugify } from "./slugify.js";
+export { subtract } from "./subtract.js";
 export { toRoman } from "./toRoman.js";
 export { truncate } from "./truncate.js";

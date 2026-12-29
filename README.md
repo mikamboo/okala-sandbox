@@ -17,6 +17,7 @@ corepack pnpm typecheck
 | `initials(name)` | Gives the uppercase first letter of each word of a name: `Élodie Durand` gives `ÉD` |
 | `parseDuration(text)` | Turns a duration into seconds: `1h 30m 15s` gives `5415`, `1h30` gives `5400` |
 | `slugify(text)` | Turns a title into a URL part: `Été à Libreville` gives `ete-a-libreville` |
+| `subtract(a, b)` | Subtracts `b` from `a`, without rounding the result: `subtract(5, 3)` gives `2` |
 | `toRoman(n)` | Writes a whole number in Roman numerals, `n` from 1 to 3999: `toRoman(2026)` gives `MMXXVI` |
 | `truncate(text, max)` | Shortens a text to `max` characters, `…` included |
 

@@ -1,5 +1,6 @@
 export { clamp } from "./clamp.js";
 export { can } from "./can.js";
+export { celsiusToFahrenheit } from "./celsiusToFahrenheit.js";
 export { chunk } from "./chunk.js";
 export { fibonacci } from "./fibonacci.js";
 export { formatBytes } from "./formatBytes.js";

@@ -10,6 +10,7 @@ corepack pnpm typecheck
 
 | Function | What it does |
 |---|---|
+| `clamp(n, min, max)` | Keeps `n` between `min` and `max`, both included, and refuses `NaN` or `min` above `max`: `clamp(42, 0, 10)` gives `10` |
 | `can(role, action)` | Tells whether an `owner`, `editor` or `viewer` may do an action, and refuses anything unknown: `can("editor", "delete")` gives `false` |
 | `fibonacci(n)` | Gives the number at position `n` of the Fibonacci sequence, `n` from 0 to 78: `fibonacci(10)` gives `55` |
 | `formatBytes(bytes)` | Writes a file size with the unit `B`, `kB`, `MB` or `GB`: `formatBytes(1500)` gives `1.5 kB` |

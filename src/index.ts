@@ -1,3 +1,4 @@
+export { clamp } from "./clamp.js";
 export { can } from "./can.js";
 export { fibonacci } from "./fibonacci.js";
 export { formatBytes } from "./formatBytes.js";
